@@ -276,9 +276,9 @@ Modifications to the Service Worker Standard {#serviceworker-mod}
 
 A {{Client}} object has an associated <dfn id="dfn-service-worker-client-lifecycle-state" for="Client">lifecycle state</dfn>, which is one of the {{ClientLifecycleState}} enumeration values.
 
-#### {{ServiceWorkerClient/lifecycleState}} #### {#service-worker-client-lifecycle-state}
+#### {{Client/lifecycleState}} #### {#service-worker-client-lifecycle-state}
 
-The <dfn attribute for="ServiceWorkerClient">lifecycleState</dfn> getter steps are to return [=this=]'s [=Client/lifecycle state=].
+The <dfn attribute for="Client">lifecycleState</dfn> getter steps are to return [=this=]'s [=Client/lifecycle state=].
 
 #### <a href="https://w3c.github.io/ServiceWorker/#clients-matchall">`matchAll(options)`</a> #### {#serviceworker-matchall-dfn}
 
