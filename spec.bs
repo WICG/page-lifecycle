@@ -127,7 +127,7 @@ A user could have multiple tabs open for the same app & URL. If they are both in
 // self.clientId on the record, so it can be retrieved later using
 // getPersistedState() (if the tab has to be reloaded after a discard).
 const persistState = async (state) => {
-  const record = {...state, cliendId: self.clientId};
+  const record = {...state, clientId: self.clientId};
 
   // Persist record to IndexedDB or SessionStorage....
 }
