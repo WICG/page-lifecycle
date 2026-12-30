@@ -404,8 +404,8 @@ The UA will typically execute [=change the frozenness of a top-level document=] 
             1. Set |element|'s [=HTMLMediaElement/resume frozen flag=] to |auto resume frozen media|.
             1. Execute [=media pause=] on |element|.
 
-        NOTE: it is intentional that the ordering between the assignment of the of frozneness state
-        occurs first before event firing.
+        NOTE: The document's frozenness state is intentionally set to true before the
+        <code>freeze</code> event is fired.
 </div>
 
 <div algorithm>
@@ -419,8 +419,8 @@ The UA will typically execute [=change the frozenness of a top-level document=] 
     1. [=Fire an event=] named <code>resume</code> at |doc|.
     1. Set |doc|'s [=Document/frozenness=] state to false.
 
-        NOTE: it is intentional that the ordering between the assignment of the of frozneness state
-        comes last after event firing.
+        NOTE: The document's frozenness state is intentionally set to false after the
+        <code>resume</code> event is fired.
 </div>
 
 <h4 id="discarding">Discarding</h4>
