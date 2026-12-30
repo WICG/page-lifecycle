@@ -378,9 +378,9 @@ The UA will typically execute [=change the frozenness of a top-level document=] 
 <div algorithm>
     To <dfn>change the frozenness of a top-level document</dfn>, given a {{Document}} |topLevelDoc| and boolean [=Document/frozenness=] state |frozenness|:
 
-    1. Assert: |doc|'s [=Document/browsing context=] is a [=top-level browsing context=].
+    1. Assert: |topLevelDoc|'s [=Document/browsing context=] is a [=top-level browsing context=].
     1. [=Change the frozenness of a document=] given |topLevelDoc|, |frozenness|, and false.
-    1. Let |descendants| be the [=list of the descendant browsing contexts=] of |doc|.
+    1. Let |descendants| be the [=list of the descendant browsing contexts=] of |topLevelDoc|.
     1. For each [=/browsing context=] |b| in |descendants|:
         1. Let |descendantDocument| be the [=active document=] of |b|.
         1. [=Change the frozenness of a document=] given |descendantDocument|, |frozenness|, and false.
