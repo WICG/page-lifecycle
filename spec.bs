@@ -412,10 +412,10 @@ The UA will typically execute [=change the frozenness of a top-level document=] 
     To run the <dfn export>resume steps</dfn> for a {{Document}} <var>doc</var>:
 
     1. Let |elements| be all [=media elements=] that are [=shadow-including descendants=] of |doc|, in [=shadow-including tree order=].
-        1. For each |element| in |elements|:
-            1. If |elements|'s [=HTMLMediaElement/resume frozen flag=] is true.
-                1. Set |elements|'s [=HTMLMediaElement/resume frozen flag=] to false.
-                1. Execute [=media play=] on |element|.
+    1. For each |element| in |elements|:
+        1. If |element|'s [=HTMLMediaElement/resume frozen flag=] is true, then:
+            1. Set |element|'s [=HTMLMediaElement/resume frozen flag=] to false.
+            1. Execute [=media play=] on |element|.
     1. [=Fire an event=] named <code>resume</code> at |doc|.
     1. Set |doc|'s [=Document/frozenness=] state to false.
 
